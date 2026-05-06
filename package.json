@@ -1,0 +1,12 @@
+{
+    "name": "jianlai-ai-theater",
+    "version": "1.0.0",
+    "description": "剑来·AI道心沉浸剧场 - 腾讯视频风格界面",
+    "type": "module",
+    "scripts": {
+        "dev": "echo 'This is a static HTML site - no build required'",
+        "build": "echo 'Static site - no build step'",
+        "preview": "echo 'Open index.html in browser'"
+    },
+    "private": true
+}
